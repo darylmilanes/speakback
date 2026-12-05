@@ -1,4 +1,4 @@
-# SpeakBack v1.0
+# SpeakBack v1.1
 Zero-cost, local-only speaking practice PWA. No build step or backend.
 
 ## Deploy
@@ -13,4 +13,7 @@ Sessions and audio blobs are stored together in one IndexedDB object store for a
 ## Release checks
 Syntax and package checks performed; actual Safari, installed iOS PWA, Android, microphone, file share, storage eviction and upgrade tests pending. Test recording twice, playback, rating, reopening, offline launch, export to Files, deletion and update on real hardware before relying on the app.
 
-Suggested commit: feat: launch SpeakBack v1.0 local speaking practice PWA
+Suggested commit: feat: launch SpeakBack v1.1 local speaking practice PWA
+
+## v1.1 educational upgrade
+Welcome guide with persistent opt-out and Settings reset; Learn tab with 30 offline lessons, completion tracking, detailed expandable rubrics, guided listening and rule-based lesson recommendations. Preferences and lesson completion use localStorage; existing IndexedDB schema is unchanged. Recommendations use lowest self-score (ties follow clarity, structure, delivery order); no audio analysis. Delete all practice data removes sessions only, not learning preferences. Test welcome opt-out/reset, lesson completion, recommendations and return to assessment, upgrade with existing recordings, and offline lessons on actual iPhone. Upload all files together, then use Check for updates. Suggested commit: feat: add SpeakBack v1.1 learning and guided assessment.
