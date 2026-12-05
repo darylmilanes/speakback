@@ -1,0 +1,16 @@
+# SpeakBack v1.0
+Zero-cost, local-only speaking practice PWA. No build step or backend.
+
+## Deploy
+Upload all files in this folder to the root of a GitHub Pages repository (or the speakback subfolder of your existing site). Enable Pages from the appropriate branch and folder. Open the HTTPS URL. On iPhone Safari, Share > Add to Home Screen. Install before recording because storage may differ between Safari and standalone mode.
+
+## Use
+Choose a scenario, record, listen, rate all three criteria, repeat, and compare. History resumes saved sessions. Export audio via the share sheet or download fallback. Settings shows audio size and deletes all data. No recording is uploaded by the app. Export important files; browser storage is not a backup. Keep the app foregrounded and screen unlocked. Recording stops when the page becomes hidden if the browser delivers that event.
+
+## Implementation notes
+Sessions and audio blobs are stored together in one IndexedDB object store for atomic saves. Recording formats are detected at runtime. The live meter is an audio level meter, not speech analysis. A 90-second foreground timer limits recording. Countdown precedes microphone permission on first use. Scores are manual. Audio-only deletion preserves ratings. Service worker caches static assets only. To release an update, change the header version, cache name and documentation together. No Firebase rules required.
+
+## Release checks
+Syntax and package checks performed; actual Safari, installed iOS PWA, Android, microphone, file share, storage eviction and upgrade tests pending. Test recording twice, playback, rating, reopening, offline launch, export to Files, deletion and update on real hardware before relying on the app.
+
+Suggested commit: feat: launch SpeakBack v1.0 local speaking practice PWA
