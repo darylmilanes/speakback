@@ -26,3 +26,6 @@ All 30 lessons have expanded discussions, application steps and reflection promp
 
 ## v1.4 Confidence & Guided Practice
 Default Just Speak mode has no ratings. Guided Practice uses nine optional observations and rounded 1–5 suggestions; unknown or incomplete criteria remain unrated. Independent Practice retains original rubrics. Existing sessions default to independent mode. Learn includes 15 written examples with optional local device speech synthesis and 15 training exercises (delivery exercises are text situations). Seven-day challenge completion is manual. Confidence is optional and self-reported. Backup includes new session fields, challenge progress and mode preference; old backups remain supported. No new backend or paid services. Test on physical iOS and Android before public launch.
+
+## v1.5 Final refinement
+Removed synthetic sample playback and speech synthesis; written examples and user audio remain. Added muted teal and blue surfaces, navy header, selected-control highlights, keyboard focus styling and navigation accessibility labels. No storage schema or backup format change. Physical device and browser regression tests remain required.
